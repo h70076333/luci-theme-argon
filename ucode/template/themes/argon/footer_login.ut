@@ -23,7 +23,6 @@
 %}
 <footer>
 	<div class="login-footer-links">
-	<div class="login-footer-links">
 		<a class="luci-link" href="http://hon2233768.3vzhuji.cn" target="_blank">宏兴智能科技 </a>
 	</div>
 	<a href="http://hon2233768.3vzhuji.cn" target="_blank" title="{{ entityencode(firmware_info, true) }}">HXZN</a>
